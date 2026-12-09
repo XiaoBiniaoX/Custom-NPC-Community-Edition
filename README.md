@@ -1,5 +1,10 @@
 # Custom NPC Community Edition
 
+[English](README.md) | [简体中文](zh_CN_README.md) | [Русский](ru_RU_README.md)
+<img width="2078" height="757" alt="logo" src="https://github.com/user-attachments/assets/b5eb4d84-d2d4-4997-955a-e7e6c64c09ae" />
+
+---
+
 **A complete rewrite of Custom NPC based on Minecraft 26.2 and 26.3, independently developed by the CNPC community.**
 
 This project takes the UI interaction experience of Noppes' CNPC 1.12.2 as its design reference, aiming to preserve the familiar interaction experience of the traditional CNPC interface while independently rewriting the entire codebase.
