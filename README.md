@@ -17,6 +17,7 @@ This project may be discontinued at any time. However, it is released under the 
 
 We believe in open and transparent development. Our code and implementation details are publicly available for inspection. We do not follow the closed-source strategy adopted by official CNPC.
 
+We welcome all developers who are willing to participate in community building, but we do not welcome placing the community's future once again in the hands of the official maintenance system that has already lost trust.
 ---
 
 ## Why Are We Making This Version?
