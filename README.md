@@ -73,6 +73,70 @@ We will no longer wait for official updates to be handed down to us. We will no 
 We will write our own code, solve our own problems, and decide the future of Custom NPC ourselves.
 
 ---
+# Our Relationship with the Official CNPC Project
+
+A project's historical contributions deserve respect, but those contributions must not become a permanent exemption from criticism, scrutiny, improvement, or the responsibility to address actual problems.
+
+The so-called "official" status is essentially just a description of the project's current maintenance arrangement, not a certification of technical quality.
+
+What users actually depend on is the code, not the identity of its maintainer. Whether a project is worth continuing to use should be determined by its actual quality, stability, maintainability, and responsiveness to the community's needs.
+
+We have no obligation to tolerate unresolved problems indefinitely simply because a project carries the official label.
+
+## The Community Does Not Owe Anyone an Endless Wait
+
+We have never believed that maintainers are obligated to accept every external contribution.
+
+Maintainers have the right to reject Pull Requests, decide the direction of their projects, and develop at their own pace.
+
+However, the community has the same right to choose alternative solutions.
+
+When maintainers choose to reject community feedback, refuse contributions from external developers, or maintain a development model that struggles to meet actual needs, the community has no reason to continue bearing the cost of waiting indefinitely.
+
+Rejecting contributions is a maintainer's freedom. Ending dependency is the community's freedom.
+
+We will no longer seek official acceptance, nor will we continue spending our time and effort on communication that leads nowhere.
+
+## Closed Source and the Cost Borne by the Community
+
+Closed-source development is not inherently wrong. Developers have the right to choose how their software is distributed and maintained.
+
+However, closed-source development also means that external developers cannot independently audit the code, fix underlying problems, or take over maintenance when the original maintainer is no longer able to continue.
+
+For infrastructure relied upon by countless maps, scripts, and addon mods, the risks created by this maintenance model do not disappear simply because the source code remains closed.
+
+Instead, these costs ultimately fall on map creators, addon developers, and ordinary users.
+
+When the official project cannot resolve problems in a timely manner, users are left searching for workarounds, addon developers have to take on additional compatibility work, and map projects are forced to deal with migration costs.
+
+**The source code may remain closed, but the costs paid by users do not disappear.**
+
+## The Community Maintenance Costs Behind 200+ Issues
+
+CN Community Issue Collection:
+
+https://docs.qq.com/sheet/DVk13UHJ0SFhGS3hh?tab=BB08J2
+
+These 200+ issues are not numbers we use to boast. They are a record of the maintenance burden that the community has been carrying for a long time.
+
+We have no intention of replacing evidence with emotion. Every fix can be traced back to a specific problem, its underlying cause, and the corresponding code changes.
+
+If a community has to take responsibility for independently addressing such a large number of issues within a relatively short period, then we have every reason to reconsider whether the original maintenance model has truly met the needs of its users.
+
+## The Future of CNPC Should Not Be Decided by a Single Maintainer
+
+We no longer believe that the future of CNPC must be decided by Noppes or GoodBird.
+
+A community ecosystem should not be held back by the personal preferences, schedules, or technical direction of a single maintainer.
+
+Map creators need reliable tools. Addon developers need dependable APIs. Ordinary users need features that can be maintained over time.
+
+They should not be forced to accept decisions that conflict with their actual needs simply to preserve a project's official status.
+
+The CNPC community already has sufficient technical expertise, development experience, and practical demand. There is no reason for us to continue placing the future of the entire ecosystem in the hands of an external maintenance decision.
+
+We have no intention of becoming the new official project. Likewise, we no longer need the old one.
+---
 
 ## Community Position
 
