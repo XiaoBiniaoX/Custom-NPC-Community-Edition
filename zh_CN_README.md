@@ -1,4 +1,5 @@
 # Custom NPC Community Edition
+<img width="2078" height="757" alt="logo" src="https://github.com/user-attachments/assets/4a8f316c-6434-4e3d-aa34-b4a3c40e6040" />
 
 **一个由 CNPC 社区自主开发、基于 Minecraft 26.2 与 26.3 完全重写的 Custom NPC。**
 
